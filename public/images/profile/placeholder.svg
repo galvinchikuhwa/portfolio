@@ -1,0 +1,14 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="profileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#profileGrad)" />
+  <circle cx="600" cy="520" r="220" fill="#0ea5e9" opacity="0.15" />
+  <circle cx="600" cy="420" r="180" fill="#f8fafc" />
+  <circle cx="600" cy="430" r="80" fill="#0f172a" />
+  <path d="M420 820c0-110 90-200 200-200s200 90 200 200" fill="#f8fafc" />
+  <text x="600" y="1040" text-anchor="middle" fill="#f8fafc" font-family="Arial, sans-serif" font-size="72" font-weight="700">profile</text>
+</svg>

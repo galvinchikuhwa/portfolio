@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="1" stop-color="#0ea5a4" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0f172a" rx="18" />
+  <rect x="40" y="40" width="720" height="440" rx="12" fill="url(#g)" opacity="0.12" />
+  <g transform="translate(56,80)" fill="#fff" font-family="Inter, Arial, sans-serif">
+    <text x="0" y="0" font-size="28" font-weight="700">Harvard CS50</text>
+    <text x="0" y="40" font-size="18" fill="#d1fae5">AI — Certificate</text>
+    <rect x="0" y="80" width="640" height="2" fill="#0ea5a4" opacity="0.6" />
+    <text x="0" y="140" font-size="14" fill="#e6eef6">This is a placeholder image representing the CS50 AI certificate.</text>
+  </g>
+</svg>

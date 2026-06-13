@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  overscroll-behavior: auto;
+  -webkit-overflow-scrolling: touch;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(45, 212, 191, 0.22), transparent 32rem),
+    radial-gradient(circle at 82% 10%, rgba(251, 113, 133, 0.2), transparent 34rem),
+    linear-gradient(135deg, #f8fafc 0%, #eef2ff 45%, #fdf2f8 100%);
+  color: #07111f;
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at 12% 14%, rgba(45, 212, 191, 0.06), transparent 32rem),
+    radial-gradient(circle at 88% 8%, rgba(250, 204, 21, 0.04), transparent 32rem),
+    linear-gradient(135deg, #00000055 0%, #020316 50%, #070a14 100%);
+  color: #f8fafc;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.35);
+}
+
+.glass {
+  @apply border border-white/40 bg-white/45 shadow-glass backdrop-blur-lg dark:border-white/10 dark:bg-black/40;
+}
+
+.terminal-line::after {
+  content: "";
+  display: inline-block;
+  width: 0.65ch;
+  height: 1.05em;
+  margin-left: 0.2rem;
+  vertical-align: -0.15em;
+  border-radius: 999px;
+  background: currentColor;
+  animation: caret 1s steps(2, start) infinite;
+}
+
+@keyframes caret {
+  50% {
+    opacity: 0;
+  }
+}
+
+.mesh {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, black, transparent 82%);
+}
+
+/* Horizontal scroll container without visible scrollbar (for mobile carousels) */
+.horizontal-scroll {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  html {
+    font-size: 80%;
+  }
+}
