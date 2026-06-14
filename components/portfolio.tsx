@@ -341,7 +341,7 @@ function Hero() {
           </div>
           <div className="grid h-full place-items-center rounded-[1.6rem] border border-white/40 bg-gradient-to-br from-slate-950 via-slate-800 to-teal-800 text-white dark:border-white/10 overflow-hidden">
             <img
-              src="/images/profile/profile.jpeg"
+              src="/images/profile/profile.jpg"
               alt="Profile placeholder"
               className="h-full w-full object-cover"
             />
